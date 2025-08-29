@@ -1,0 +1,52 @@
+/* index.css */
+
+/* Global background */
+body {
+  background-color: #f8f9fa; /* Bootstrap light gray */
+  font-family: "Segoe UI", Roboto, sans-serif;
+}
+
+/* Navbar styling */
+.navbar {
+  border-bottom: 2px solid #e6dee5;
+}
+
+/* Recipe cards */
+.card {
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Recipe images */
+.card img {
+  object-fit: cover;
+  height: 200px;
+}
+
+/* Search bar */
+.search-bar {
+  max-width: 400px;
+  margin: 1rem auto;
+}
+
+/* Favorite button */
+.btn-fav {
+  background-color: #fd80bc; 
+  color: white;
+  border-radius: 8px;
+}
+.btn-fav:hover {
+  background-color: #ce6f78;
+}
+
+/* Favorites badge in navbar */
+.navbar .badge {
+  font-size: 0.85rem;
+  padding: 0.4em 0.6em;
+  border-radius: 50%;
+}
